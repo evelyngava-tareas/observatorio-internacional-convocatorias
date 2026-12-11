@@ -1,0 +1,446 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Observatorio Internacional de Convocatorias de Innovación Tecnopedagógica">
+    <title>Observatorio Internacional de Convocatorias</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header class="header">
+    <a class="brand" href="#inicio">
+        <span class="logo">OI</span>
+        <span>
+            <b>OBSERVATORIO</b>
+            <small>Innovación tecnopedagógica</small>
+        </span>
+    </a>
+
+    <button id="menuToggle" aria-label="Abrir menú">☰</button>
+
+    <nav id="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#estadisticas">Estadísticas</a>
+        <a href="#catalogo">Convocatorias</a>
+        <a href="#monitoreo">Monitoreo</a>
+        <a href="#priorizacion">Priorización</a>
+        <a href="#alertas">Alertas</a>
+        <a href="#areas">Áreas</a>
+        <a href="#impacto">Impacto</a>
+        <a href="#reportes">Reportes</a>
+        <a href="#metodologia">Metodología</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+    <div>
+        <p class="eyebrow">VIGILANCIA INTERNACIONAL · 2026—2028</p>
+
+        <h1>Oportunidades que impulsan la <em>innovación educativa</em></h1>
+
+        <p class="lead">
+            Seguimiento, identificación y análisis de convocatorias,
+            programas y alianzas para transformar la educación mediante
+            tecnología, investigación y cooperación internacional.
+        </p>
+
+        <a class="btn primary" href="#catalogo">Explorar oportunidades</a>
+        <a class="btn outline" href="#metodologia">Nuestra metodología</a>
+
+        <p class="updated">
+            ● Última revisión:
+            <b id="lastUpdate">07/12/2026</b>
+            | Próxima revisión:
+            <b>14/12/2026 · 08:00 (Ecuador)</b>
+        </p>
+    </div>
+
+    <div class="orb">
+        <div class="core">
+            <small>EDU</small>
+            <b>TECH</b>
+            <small>GLOBAL</small>
+        </div>
+        <span>IA</span>
+        <span>XR</span>
+        <span>STEM</span>
+    </div>
+</section>
+
+<section class="section">
+    <div class="heading">
+        <div>
+            <p class="eyebrow">PANEL EJECUTIVO</p>
+            <h2>Panorama del observatorio</h2>
+        </div>
+        <p>Cifras calculadas a partir de la matriz de seguimiento.</p>
+    </div>
+
+    <div class="metrics">
+        <article>
+            <small>Registros en seguimiento</small>
+            <strong id="total">45</strong>
+            <span>Oportunidades y programas</span>
+        </article>
+
+        <article>
+            <small>Convocatorias vigentes</small>
+            <strong id="open">2</strong>
+            <span>Estado oficial abierto</span>
+        </article>
+
+        <article>
+            <small>Por confirmar</small>
+            <strong id="confirm">13</strong>
+            <span>Requieren validación adicional</span>
+        </article>
+
+        <article>
+            <small>Monitoreo estratégico</small>
+            <strong id="monitor">30</strong>
+            <span>Cartera permanente</span>
+        </article>
+    </div>
+
+    <div class="period">
+        <div>
+            <small>Inicio del proyecto</small>
+            <b>21 nov 2026</b>
+        </div>
+        <div>
+            <small>Última revisión ordinaria</small>
+            <b>27 mar 2028</b>
+        </div>
+        <div>
+            <small>Fin de vigencia</small>
+            <b>31 mar 2028</b>
+        </div>
+        <div>
+            <small>Frecuencia</small>
+            <b>Cada lunes · 08:00</b>
+        </div>
+    </div>
+</section>
+
+<section class="section tint" id="estadisticas">
+    <div class="heading">
+        <div>
+            <p class="eyebrow">LECTURA DE DATOS</p>
+            <h2>Indicadores y estadísticas</h2>
+        </div>
+        <p>Distribución de registros de la revisión del 7 de diciembre de 2026.</p>
+    </div>
+
+    <div class="panels">
+        <article class="panel">
+            <h3>Estado de las oportunidades</h3>
+            <div id="statusChart"></div>
+        </article>
+
+        <article class="panel">
+            <h3>Prioridad institucional</h3>
+            <div id="priorityChart"></div>
+            <small>Prioridad aplicada a las 15 oportunidades específicas.</small>
+        </article>
+    </div>
+</section>
+
+<section class="section" id="catalogo">
+    <div class="heading">
+        <div>
+            <p class="eyebrow">BUSCADOR</p>
+            <h2>Catálogo de convocatorias</h2>
+        </div>
+        <p>Consulta fechas, organismo, temática, estado y fuente oficial.</p>
+    </div>
+
+    <div class="tools">
+        <input id="searchInput" type="search" placeholder="Buscar convocatoria, organismo o temática...">
+
+        <select id="statusFilter">
+            <option value="all">Todos los estados</option>
+            <option>Vigente</option>
+            <option>Por confirmar</option>
+            <option>Vencida</option>
+            <option>Monitoreo Estratégico</option>
+        </select>
+
+        <select id="typeFilter">
+            <option value="all">Todos los tipos</option>
+        </select>
+    </div>
+
+    <div class="tablebox">
+        <table>
+            <thead>
+                <tr>
+                    <th>Oportunidad</th>
+                    <th>Organismo</th>
+                    <th>Área principal</th>
+                    <th>Cierre</th>
+                    <th>Estado</th>
+                    <th>Fuente</th>
+                </tr>
+            </thead>
+            <tbody id="opportunityTable">
+                <tr>
+                    <td colspan="6">Cargando...</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p class="count" id="resultsCount"></p>
+</section>
+
+<section class="section tint" id="monitoreo">
+    <div class="heading">
+        <div>
+            <p class="eyebrow">CARTERA PERMANENTE</p>
+            <h2>Monitoreo estratégico</h2>
+        </div>
+        <p>Programas, premios, redes e iniciativas que se conservan aunque no tengan edición abierta.</p>
+    </div>
+
+    <div class="note">
+        <b>30 iniciativas en cartera</b>
+        <span>Sin fecha confirmada no significa convocatoria abierta.</span>
+    </div>
+
+    <div class="cards" id="monitorGrid"></div>
+</section>
+
+<section class="section" id="priorizacion">
+    <div class="heading">
+        <div>
+            <p class="eyebrow">DECISIÓN INSTITUCIONAL</p>
+            <h2>Priorización y canalización</h2>
+        </div>
+        <p>La pertinencia temática no equivale automáticamente a elegibilidad.</p>
+    </div>
+
+    <div class="priorities" id="priorityGrid"></div>
+</section>
+
+<section class="section tint" id="alertas">
+    <div class="heading">
+        <div>
+            <p class="eyebrow">CONTROL DE PLAZOS</p>
+            <h2>Alertas y calendario</h2>
+        </div>
+        <p>Las fechas se muestran solo cuando están respaldadas por la fuente consultada.</p>
+    </div>
+
+    <div class="chips" id="alertSummary"></div>
+
+    <div class="tablebox">
+        <table>
+            <thead>
+                <tr>
+                    <th>Oportunidad</th>
+                    <th>Fecha de cierre</th>
+                    <th>Días restantes</th>
+                    <th>Urgencia</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody id="alertTable"></tbody>
+        </table>
+    </div>
+</section>
+
+<section class="section" id="areas">
+    <div class="heading">
+        <div>
+            <p class="eyebrow">VIGILANCIA TEMÁTICA</p>
+            <h2>Áreas de vigilancia</h2>
+        </div>
+        <p>Líneas de observación definidas en el Prompt Maestro.</p>
+    </div>
+
+    <div class="topics">
+        <article>
+            <b>✦</b>
+            <h3>Inteligencia artificial</h3>
+            <p>IA generativa, aprendizaje adaptativo y uso responsable en educación.</p>
+        </article>
+
+        <article>
+            <b>◈</b>
+            <h3>XR y mundos virtuales</h3>
+            <p>Realidad virtual, aumentada, mixta, simulación y laboratorios virtuales.</p>
+        </article>
+
+        <article>
+            <b>⌘</b>
+            <h3>STEM y robótica</h3>
+            <p>Educación STEM/STEAM, programación y tecnologías emergentes.</p>
+        </article>
+
+        <article>
+            <b>◇</b>
+            <h3>EdTech y e-learning</h3>
+            <p>Plataformas, recursos digitales, educación abierta y transformación universitaria.</p>
+        </article>
+
+        <article>
+            <b>◎</b>
+            <h3>Inclusión y accesibilidad</h3>
+            <p>Tecnologías de apoyo y diseño accesible.</p>
+        </article>
+
+        <article>
+            <b>♧</b>
+            <h3>Sostenibilidad</h3>
+            <p>Educación ambiental y soluciones digitales responsables.</p>
+        </article>
+    </div>
+</section>
+
+<section class="section tint" id="impacto">
+    <div class="heading">
+        <div>
+            <p class="eyebrow">VALOR INSTITUCIONAL</p>
+            <h2>Análisis de impacto institucional</h2>
+        </div>
+        <p>Resultados potenciales sujetos a las bases y elegibilidad de cada oportunidad.</p>
+    </div>
+
+    <div class="impact">
+        <article>
+            <b>01</b>
+            <h3>Financiamiento</h3>
+            <p>Fondos y apoyos para proyectos de innovación e investigación.</p>
+        </article>
+
+        <article>
+            <b>02</b>
+            <h3>Investigación y publicaciones</h3>
+            <p>Conexión con proyectos, congresos y oportunidades editoriales.</p>
+        </article>
+
+        <article>
+            <b>03</b>
+            <h3>Cooperación internacional</h3>
+            <p>Alianzas, consorcios y redes entre instituciones.</p>
+        </article>
+
+        <article>
+            <b>04</b>
+            <h3>Innovación docente</h3>
+            <p>Metodologías, recursos digitales, formación y prototipos.</p>
+        </article>
+    </div>
+</section>
+
+<section class="section" id="reportes">
+    <div class="heading">
+        <div>
+            <p class="eyebrow">DOCUMENTACIÓN</p>
+            <h2>Reportes y documentación</h2>
+        </div>
+        <p>Historial de archivos semanales; cada ejecución conservará su propio reporte.</p>
+    </div>
+
+    <div class="report">
+        <div class="xls">XLS</div>
+
+        <div>
+            <b>Reporte semanal · 7 de diciembre de 2026</b>
+            <small>Excel ejecutivo · 4 hojas · 45 registros</small>
+        </div>
+
+        <a class="btn primary"
+           href="reportes/Reporte_Semanal_Convocatorias_Innovacion_Tecnopedagogica_2026-12-07.xlsx"
+           download>
+            Descargar Excel
+        </a>
+    </div>
+
+    <p class="muted">
+        La automatización de reportes y la incorporación de nuevos archivos se configurarán con GitHub Actions.
+    </p>
+</section>
+
+<section class="section tint" id="metodologia">
+    <div class="heading">
+        <div>
+            <p class="eyebrow">TRANSPARENCIA</p>
+            <h2>Metodología</h2>
+        </div>
+        <p>Proceso de vigilancia basado en el Prompt Maestro versión 2.0.</p>
+    </div>
+
+    <div class="steps">
+        <article>
+            <b>01</b>
+            <h3>Búsqueda internacional</h3>
+            <p>Organismos multilaterales, universidades, gobiernos, redes y fundaciones.</p>
+        </article>
+
+        <article>
+            <b>02</b>
+            <h3>Verificación oficial</h3>
+            <p>Existencia, fechas, requisitos, beneficios, elegibilidad y enlaces.</p>
+        </article>
+
+        <article>
+            <b>03</b>
+            <h3>Análisis y priorización</h3>
+            <p>Distingue pertinencia, elegibilidad, viabilidad y prioridad.</p>
+        </article>
+
+        <article>
+            <b>04</b>
+            <h3>Seguimiento y alertas</h3>
+            <p>Calcula plazos y conserva iniciativas sin fechas ficticias.</p>
+        </article>
+
+        <article>
+            <b>05</b>
+            <h3>Actualización</h3>
+            <p>Compara reportes y registra fuentes y cambios.</p>
+        </article>
+    </div>
+
+    <div class="warning">
+        <b>Nota de control de calidad</b>
+        <p>
+            Siete registros específicos de Horizon Europe se conservan en revisión,
+            pero sus fechas no fueron confirmadas individualmente.
+            Se muestran como “Por confirmar”.
+            La elegibilidad de Ecuador debe verificarse en cada convocatoria.
+        </p>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <b>Observatorio Internacional de Convocatorias</b>
+
+    <p>Innovación tecnopedagógica para transformar la educación</p>
+
+    <p>Vigencia: 21/11/2026–31/03/2028</p>
+
+    <small>
+        Verifica siempre las condiciones en la fuente oficial antes de postular.
+    </small>
+
+    <div class="footer-author">
+        <span>Desarrollado por</span>
+        <strong>Evelyn Galarza Valarezo</strong>
+        <small>Prácticum 1 · 2026–2028</small>
+    </div>
+</footer>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
